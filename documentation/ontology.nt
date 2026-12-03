@@ -1,9 +1,9 @@
 <https://edint.es/def/servicios-publicos> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
-<https://edint.es/def/servicios-publicos> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/servicios-publicos/0.1.1> .
+<https://edint.es/def/servicios-publicos> <http://www.w3.org/2002/07/owl#versionIRI> <https://edint.es/def/servicios-publicos/0.1.2> .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/abstract> "La Ontología de Servicios Públicos describe conceptos relacionados con los servicios municipales suministrados a la ciudadanía, los trámites administrativos asociados a los servicios, y los roles involucrados."@es .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/abstract> "The Public Services Ontology describes concepts related to public services provided to citizens, administrative procedures associated with these services, and the roles involved."@en .
-<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Public Services Ontology. EDINT. Revision: v0.1.1."@en .
-<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Servicios Públicos. EDINT. Revisión: v0.1.1."@es .
+<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/bibliographicCitation> "EDINT Public Services Ontology. EDINT. Revision: v0.1.2."@en .
+<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/bibliographicCitation> "Ontología EDINT de Servicios Públicos. EDINT. Revisión: v0.1.2."@es .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/created> "2026-03-23"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/creator> _:genid1 .
 _:genid1 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
@@ -25,9 +25,9 @@ _:genid6 <https://schema.org/affiliation> <https://oeg.fi.upm.es/> .
 _:genid6 <http://xmlns.com/foaf/0.1/name> "Socorro Bernardos" .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/description> "La Ontología de Servicios Públicos describe conceptos relacionados con los servicios municipales suministrados a la ciudadanía, los trámites administrativos asociados a los servicios, y los roles involucrados."@es .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/description> "The Public Services Ontology describes concepts related to public services provided to citizens, administrative procedures associated with these services, and the roles involved."@en .
-<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/issued> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/issued> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> .
-<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/modified> "2026-09-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/modified> "2026-12-03"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://edint.es/def/servicios-publicos> <http://purl.org/dc/terms/publisher> _:genid7 .
 _:genid7 <https://schema.org/affiliation> "Federación Española de Municipios y Provincias" .
 _:genid7 <http://xmlns.com/foaf/0.1/name> "FEMP" .
@@ -38,8 +38,8 @@ _:genid7 <http://xmlns.com/foaf/0.1/homepage> <https://www.femp.es/> .
 <https://edint.es/def/servicios-publicos> <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/servicios-publicos#" .
 <https://edint.es/def/servicios-publicos> <http://www.w3.org/2000/01/rdf-schema#label> "Public Services"@en .
 <https://edint.es/def/servicios-publicos> <http://www.w3.org/2000/01/rdf-schema#label> "Servicios Públicos"@es .
-<https://edint.es/def/servicios-publicos> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-servicios-publicos/releases/tag/v0.1.0> .
-<https://edint.es/def/servicios-publicos> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.1" .
+<https://edint.es/def/servicios-publicos> <http://www.w3.org/2002/07/owl#priorVersion> <https://github.com/EDINT-Ontologia/edint-ontologia-servicios-publicos/releases/tag/v0.1.1> .
+<https://edint.es/def/servicios-publicos> <http://www.w3.org/2002/07/owl#versionInfo> "0.1.2" .
 <https://edint.es/def/servicios-publicos> <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-servicios-publicos> .
 <https://edint.es/def/servicios-publicos> <https://schema.org/creativeWorkStatus> "Ontology Specification"@en .
 <https://edint.es/def/servicios-publicos> <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" .

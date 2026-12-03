@@ -414,10 +414,10 @@
   } ],
   "http://purl.org/dc/terms/bibliographicCitation" : [ {
     "@language" : "en",
-    "@value" : "EDINT Public Services Ontology. EDINT. Revision: v0.1.1."
+    "@value" : "EDINT Public Services Ontology. EDINT. Revision: v0.1.2."
   }, {
     "@language" : "es",
-    "@value" : "Ontología EDINT de Servicios Públicos. EDINT. Revisión: v0.1.1."
+    "@value" : "Ontología EDINT de Servicios Públicos. EDINT. Revisión: v0.1.2."
   } ],
   "http://purl.org/dc/terms/created" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
@@ -445,14 +445,14 @@
   } ],
   "http://purl.org/dc/terms/issued" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-09-17"
+    "@value" : "2026-12-03"
   } ],
   "http://purl.org/dc/terms/license" : [ {
     "@id" : "https://creativecommons.org/licenses/by-sa/4.0/"
   } ],
   "http://purl.org/dc/terms/modified" : [ {
     "@type" : "http://www.w3.org/2001/XMLSchema#date",
-    "@value" : "2026-09-17"
+    "@value" : "2026-12-03"
   } ],
   "http://purl.org/dc/terms/publisher" : [ {
     "@id" : "_:genid7"
@@ -478,13 +478,13 @@
     "@value" : "Servicios Públicos"
   } ],
   "http://www.w3.org/2002/07/owl#priorVersion" : [ {
-    "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-servicios-publicos/releases/tag/v0.1.0"
+    "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-servicios-publicos/releases/tag/v0.1.1"
   } ],
   "http://www.w3.org/2002/07/owl#versionIRI" : [ {
-    "@id" : "https://edint.es/def/servicios-publicos/0.1.1"
+    "@id" : "https://edint.es/def/servicios-publicos/0.1.2"
   } ],
   "http://www.w3.org/2002/07/owl#versionInfo" : [ {
-    "@value" : "0.1.1"
+    "@value" : "0.1.2"
   } ],
   "https://schema.org/codeRepository" : [ {
     "@id" : "https://github.com/EDINT-Ontologia/edint-ontologia-servicios-publicos"
