@@ -323,7 +323,7 @@ _:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1
 <http://data.europa.eu/m8g/ContactPoint> <http://www.w3.org/2000/01/rdf-schema#comment> "Information (e.g. e-mail address, telephone number) of a person or department through which the user can get in touch with."@en .
 <http://data.europa.eu/m8g/ContactPoint> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> <http://data.europa.eu/m8g> .
 <http://data.europa.eu/m8g/ContactPoint> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Point"@en .
-<http://data.europa.eu/m8g/ContactPoint> <http://www.w3.org/2004/02/skos/core#scopeNote> "The Core Public Organization Vocabulary defines properties for telephone number, e-mail address and opening hours although it is noteworthy that the class is based on schema.org's <a href=\\\"http://schema.org/ContactPoint\\\"> ContactPoint </a> class  that has additional properties that some implementations may find useful."@en .
+<http://data.europa.eu/m8g/ContactPoint> <http://www.w3.org/2004/02/skos/core#scopeNote> "The Core Public Organization Vocabulary defines properties for telephone number, e-mail address and opening hours although it is noteworthy that the class is based on schema.org's <a href=\\\"https://schema.org/ContactPoint\\\"> ContactPoint </a> class  that has additional properties that some implementations may find useful."@en .
 # 
 # http://data.europa.eu/m8g/PublicOrganisation
 <http://data.europa.eu/m8g/PublicOrganisation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .

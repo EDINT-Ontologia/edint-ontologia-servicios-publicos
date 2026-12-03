@@ -563,7 +563,7 @@ type of audience, etc. The Concept is at its turn related to a Collection, which
         <rdfs:comment xml:lang="en">Information (e.g. e-mail address, telephone number) of a person or department through which the user can get in touch with.</rdfs:comment>
         <rdfs:isDefinedBy rdf:resource="http://data.europa.eu/m8g"/>
         <rdfs:label xml:lang="en">Contact Point</rdfs:label>
-        <skos:scopeNote xml:lang="en">The Core Public Organization Vocabulary defines properties for telephone number, e-mail address and opening hours although it is noteworthy that the class is based on schema.org&apos;s &lt;a href=\&quot;http://schema.org/ContactPoint\&quot;&gt; ContactPoint &lt;/a&gt; class  that has additional properties that some implementations may find useful.</skos:scopeNote>
+        <skos:scopeNote xml:lang="en">The Core Public Organization Vocabulary defines properties for telephone number, e-mail address and opening hours although it is noteworthy that the class is based on schema.org&apos;s &lt;a href=\&quot;https://schema.org/ContactPoint\&quot;&gt; ContactPoint &lt;/a&gt; class  that has additional properties that some implementations may find useful.</skos:scopeNote>
     </owl:Class>
     
 
